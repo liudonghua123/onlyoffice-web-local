@@ -48,6 +48,27 @@
 
 若无法获取文件名，将终止操作并提示错误。
 
+## 👁️ 文档查看器
+
+### 功能说明
+
+提供简单的 Office 文档查看器，类似于 pdf.js 的 viewer.html。支持以只读模式预览 Office 文件。
+
+### 使用方法
+
+访问 `viewer.html` 并提供 `file` 参数：
+
+* `file`（必填）：要预览的 Office 文件的 URL
+
+示例：
+```
+viewer.html?file=https://example.com/document.docx
+```
+
+支持格式：DOCX、XLSX、PPTX 等。
+
+注意：文件必须通过 HTTP/HTTPS 可访问，并支持 CORS 以便在浏览器中加载。
+
 
 
 ## word

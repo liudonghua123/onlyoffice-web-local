@@ -46,7 +46,26 @@ Example:
 ?filename=00.pptx&url=https://example.com/files/00.pptx
 ```
 
-### File Name Retrieval Priority
+## 👁️ Document Viewer
+
+### Functionality
+
+Provides a simple viewer for Office documents, similar to pdf.js's viewer.html. Supports previewing Office files in view-only mode.
+
+### Usage
+
+Access `viewer.html` with the `file` parameter:
+
+- `file` (required): URL of the Office file to preview
+
+Example:
+```
+viewer.html?file=https://example.com/document.docx
+```
+
+Supported formats: DOCX, XLSX, PPTX, etc.
+
+Note: The file must be accessible via HTTP/HTTPS and support CORS for loading in the browser.
 
 1. Route parameter `filename`
 2. Parsed from `url`
